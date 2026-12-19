@@ -2,7 +2,7 @@
 
 Marketing tactics, frameworks, and experiments — collected from the best operators online, then tested on a real brand.
 
-Most marketing content is theory or screenshots of someone else's dashboard. This repo is the opposite: every tactic here gets a source, a plain-English explanation, and — wherever possible — a test on a real swimwear brand I run, the swimwear brand I run, with the result written down whether it worked or not.
+Most marketing content is theory or screenshots of someone else's dashboard. This repo is the opposite: every tactic here gets a source, a plain-English explanation, and — wherever possible — a test on a real swimwear brand I run, with the result written down whether it worked or not.
 
 ## What's inside
 
